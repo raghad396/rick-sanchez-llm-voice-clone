@@ -1,0 +1,14 @@
+torch
+torchaudio
+transformers>=4.56
+peft>=0.17
+accelerate
+numpy
+librosa
+s3tokenizer
+diffusers
+omegaconf
+resemble-perth
+conformer==0.3.2
+pyloudnorm
+setuptools<81  # resemble-perth (Chatterbox watermark) still imports pkg_resources
